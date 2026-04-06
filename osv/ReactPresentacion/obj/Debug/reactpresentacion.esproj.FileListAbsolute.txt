@@ -1,0 +1,2 @@
+C:\Users\pasanteit\Desktop\osvaldo\ReactPresentacion\obj\Debug\reactpresentacion.esproj.SuggestedBindingRedirects.cache
+C:\Users\pasanteit\Desktop\osvaldo\ReactPresentacion\obj\Debug\reactpresentacion.esproj.CoreCompileInputs.cache
